@@ -11,6 +11,11 @@ A personal log of problem-solving patterns, triggers, and plain-English recipes 
 * **Pattern:** Hash Set (`set()`).
 * **Recipe:** Loop through the list once. If `num` is already in `seen`, return `True`; otherwise `seen.add(num)`.
 
+### Intersection of Two Arrays (Easy)
+* **Trigger:** Finding unique elements that appear in both of two given lists.
+* **Pattern:** Two Hash Sets (`set(nums1)` + `result_set = set()`).
+* **Recipe:** Convert `nums1` into a `set` for instant lookup, loop through `nums2` adding any match (`if num in nums1`) into `result_set` to prevent duplicates, and return `list(result_set)`.
+
 ### Valid Anagram (Easy)
 * **Trigger:** Checking if two strings use the exact same characters the exact same number of times.
 * **Pattern:** Hash Map Frequency Counter (`{}`).
