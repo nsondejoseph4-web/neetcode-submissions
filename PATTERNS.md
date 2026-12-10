@@ -11,6 +11,11 @@ A personal log of problem-solving patterns, triggers, and plain-English recipes 
 * **Pattern:** Hash Set (`set()`).
 * **Recipe:** Loop through the list once. If `num` is already in `seen`, return `True`; otherwise `seen.add(num)`.
 
+* ### Contains Duplicate II (Easy)
+* **Trigger:** Checking if two identical items appear within at most `k` indices of each other.
+* **Pattern:** Sliding Window Hash Set (`window = set()`).
+* **Recipe:** Loop through indices `i` with `range(len(nums))`. If `nums[i]` is already in `window`, return `True`; otherwise `window.add(nums[i])` and if `len(window) > k`, run `window.remove(nums[i - k])`. Return `False` at the end.
+
 ### Intersection of Two Arrays (Easy)
 * **Trigger:** Finding unique elements that appear in both of two given lists.
 * **Pattern:** Two Hash Sets (`set(nums1)` + `result_set = set()`).
