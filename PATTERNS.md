@@ -26,6 +26,11 @@ A personal log of problem-solving patterns, triggers, and plain-English recipes 
 * **Pattern:** One-Pass Hash Map (`{number: index}`).
 * **Recipe:** Loop through indices `i`. Calculate `difference = target - nums[i]`. If `difference` is in `seen`, return `[seen[difference], i]`; otherwise save `seen[nums[i]] = i`.
 
+* ### Jewels and Stones (Easy)
+* **Trigger:** Counting how many items in a second list/string match any valid item from a first list/string (allowing repeats).
+* **Pattern:** Hash Set (`set(jewels)`) + Integer Counter (`count = 0`).
+* **Recipe:** Convert `jewels` into a `set` for instant lookup, initialize `count = 0`, loop through each character in `stones` incrementing `count += 1` whenever `char in jewel_set`, and return `count`.
+
 ### Group Anagrams (Medium)
 * **Trigger:** Grouping words that are anagrams of each other into separate lists.
 * **Pattern:** Sorted Fingerprint Key + Hash Map (`{sorted_word: [words]}`).
